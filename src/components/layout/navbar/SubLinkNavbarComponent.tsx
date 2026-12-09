@@ -1,0 +1,15 @@
+import type { MenuItem } from "./NavbarComponent";
+
+export default function SubLinkNavbarComponent({ item }: { item: MenuItem }) {
+  return (
+    <a
+      className="flex min-w-80 flex-row gap-4 rounded-md p-3 leading-none no-underline transition-colors outline-none select-none hover:bg-muted hover:text-accent-foreground static"
+      href={item.url}
+    >
+      <div>
+        <div className="text-sm font-semibold">{item.name}</div>
+        <p className="text-sm leading-snug text-muted-foreground">{item.name}</p>
+      </div>
+    </a>
+  );
+}
